@@ -1,0 +1,154 @@
+<<<<<<< HEAD
+=======
+# Ignore Visual Studio settings
+.vs/
+.vscode/
+
+>>>>>>> 2ebf73c093144c12075465abbd025510ee8d9bc1
+# Ignore Entity Framework migrations (if you want to exclude them)
+Infrastructure/Migrations/
+
+Al-Maaly-Gate-School/bin
+Al-Maaly-Gate-School/obj
+
+Application/bin
+Application/obj
+
+Common/bin
+Common/obj
+
+Domain/bin
+Domain/obj
+
+Infrastructure/bin
+Infrastructure/obj
+
+Tests/bin
+Tests/obj
+
+<<<<<<< HEAD
+## Ignore Visual Studio temporary files, build results, and user-specific files
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]64/
+[Aa][Rr][Mm]/
+
+# VS user files
+*.user
+*.userosscache
+*.suo
+*.sdf
+*.cache
+*.dbmdl
+*.jfm
+*.tlog
+*.rsuser
+*.VC.db
+*.VC.VC.opendb
+*.VC.opendb
+*.vspscc
+
+# IDE folders
+.vs/
+.idea/
+.vscode/
+
+# Test results
+TestResult*/
+[Tt]est[Rr]esult*
+*.coverage
+*.coveragexml
+
+# Build logs
+*.log
+*.tlog
+*.wrn
+*.err
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+*.lock.json
+packages/
+!**/packages/build/
+!**/packages/repositories.config
+
+# Dotnet CLI
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.deps.json
+
+# Entity Framework
+Migrations/obj/
+Migrations/bin/
+
+# ASP.NET publish files
+wwwroot/
+publish/
+out/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Other environment folders
+node_modules/
+bower_components/
+typings/
+dist/
+coverage/
+
+# OS generated files
+ehthumbs.db
+Icon?
+Thumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Others
+*.swp
+*.lock
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Launch settings (optional to ignore if you don’t share dev configs)
+Properties/launchSettings.json
+=======
+
+# Other temporary files
+*.user
+*.suo
+*.cache
+*.log
+**/bin/
+**/obj/
+>>>>>>> 2ebf73c093144c12075465abbd025510ee8d9bc1
